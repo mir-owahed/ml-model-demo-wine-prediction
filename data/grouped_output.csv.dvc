@@ -1,0 +1,6 @@
+outs:
+- md5: 9d2ba1015032cef9ef3d37a2d1a28566
+  size: 36612
+  isexec: true
+  hash: md5
+  path: grouped_output.csv
